@@ -1,39 +1,57 @@
-‚
-$1a953686-d343-40cc-b597-2ba6ab86874dtest2*test2:◊ÌŒ◊Ñàë˜Ä™Õ
-$cd099ec2-262f-4964-88c1-5f2d67dbdf55Model *Model@rIdíReCoRdVeRsIoNò¢ReCoRdStAtE™D
-$f8f49bce-a2aa-452b-aa57-45e9368c945a	Constants"	Constants2Cnst≤D
-$81eee2e9-edaf-4dbb-ac45-0d6c8bef0f3aEnumerations"Enumerations@∫í
-$6378d592-2fd3-451f-981c-6fb04ccfda96Catalogs	"CatalogsB}
-$5985fd99-40a0-4c80-befb-91bd915cc125ListCatalogs"ListCatalogs2CtlgH∞∫Code¿ Name⁄DescriptionÄê¬IsFolderJ‘
-$a0c0020f-78d0-4fe9-a38c-ad00e4904175	Relations"	Relations:L
-$4687c848-658d-4585-8d03-b96545384fdb
+∂
+$bdeeb4b4-776e-49de-8c90-dfd532f79e14test2*test2:êÙŒ◊ò¬ÒæÄ™Õ
+$37e0058a-22b0-4ff9-8c1e-7963418d569bModel *Model@rIdíReCoRdVeRsIoNò¢ReCoRdStAtE™D
+$576f7e88-9188-4db2-9eea-3bb1fd63fe11	Constants"	Constants2Cnst≤D
+$8e4b1421-0fbe-48d2-a70b-10fe24524ad3Enumerations"Enumerations@∫í
+$cb4a38b6-84f5-46cc-b26d-f4a090cb7417Catalogs	"CatalogsB}
+$e37df6fa-602b-4604-a7dc-44852993c25fListCatalogs"ListCatalogs2CtlgH∞∫Code¿ Name⁄DescriptionÄê¬IsFolderJ‘
+$ffe50aaa-e567-4500-9d42-cf3c3f9058e5	Relations"	Relations:L
+$e0d1a031-83d5-4089-8392-bdade6116985
 ManyToMany"
 ManyToMany2
 ManyToManyHBF
-$d16da029-0709-4658-ad97-69c3273ff6beOneToOne"OneToOne2OneToOneH¬∏
-$9dc3eab3-1336-46e7-94a5-7c7055a6296e	Documents"	DocumentsBÉ
-$4eef7745-4ae3-4938-bc50-1e5e4444b6e3ListDocuments"ListDocuments2Doc@rDocShortTypeId∫Ä»é¸çˇˇˇˇ 	DocNumber–⁄IsPostedÄà¢m
-$d1e6f06a-ca98-4423-bfa8-be6c4bfcf254	Registers"	Registers0JRegÄ⁄$c9fc0a1a-3980-41e3-a988-25b2bc65311d™<
-$9e77b520-4f60-4ab0-9df4-38034af62109Journals"Journals@≤>
-$69db0cb7-9920-4c02-9127-1d6a45a250c3	Sequences"	Sequences∫˙
-$7d81ea1c-09b0-48d3-9972-274dd84ef7a6Timeline"Timeline@bDocDateTimeí@
-$973a8461-582a-4879-9420-3474f714bc5f
+$b7cb57e2-5f57-4632-9b68-0efafbaf677dOneToOne"OneToOne2OneToOneH¬∏
+$98734622-b72d-4cf7-9551-513e0e340eb7	Documents"	DocumentsBÉ
+$06e5a0a9-99cf-4592-baf9-e4b90719a62fListDocuments"ListDocuments2Doc@rDocShortTypeId∫Ä»é¸çˇˇˇˇ 	DocNumber–⁄IsPostedÄà¢m
+$5f676175-6d93-4a57-8c4c-94db762b9488	Registers"	Registers0JRegÄ⁄$521c788f-a145-42c2-96c5-b05ab4f09e27™<
+$da1a1884-4e23-466d-9e7d-88fd8e6d8b16Journals"Journals@≤>
+$c56982ef-922f-4bab-ade2-66454746db0b	Sequences"	Sequences∫˙
+$f11281fb-5e35-4a1e-847d-9595fd34a9adTimeline"Timeline@bDocDateTimeí@
+$5d33376c-fb7e-4e3d-8f71-064227f2529b
 Properties"
 Properties@≤,	(
-$12f63234-0936-4098-b40e-803481dd5bca≤,(
-$3edbe65b-55f8-4a31-9845-ee1dc4543c9f≤,(
-$c0ee853f-3cfe-4f83-88ec-c4fa793fc57d≤,(
-$424e2b0b-9807-454b-846b-3d79ee5b9741≤,
+$c5015eb6-9172-408c-a7fe-738713456480≤,(
+$359c3d31-8424-430a-a621-b357d36b25b5≤,(
+$68a25021-ce96-469c-914d-519156eb270c≤,(
+$f435588d-7e16-4397-9cd1-f736d6b57b2e≤,
 (
-$04170475-ae93-48a7-b8af-cf829eb5d63f∏“å
-$aa466be4-6fde-4e96-a966-10fc736f76cbCommon"Common0:õ
-$ee3ae593-b7b5-4167-b0e8-38102cf051d3Roles"Roles@™(X≤(X∫(08X`h» (08X`hx®»»˙(08X`hx®»»ö(B4
-$fd088055-7d40-457c-adf2-25df8d668a7bViews"Views≤B
-$7a9a5c29-96c3-48c2-85a6-b116184f9cffBaseConfigsBaseConfigs@¬º
-$7e5368bf-1fed-4476-9f77-4c30c281ff62PluginsPlugins"µ
-$ED93228B-8D8E-456C-9688-37EEB1B2D8350.1Sample"+vSharpStudio plugin with several generators(2l
+$78ff8f01-7ab9-4893-a70e-b397ba27a0a5∏“å
+$bd5fa1be-7dd1-4534-91ff-9afe19886697Common"Common0:õ
+$b69566dd-ecc6-4297-a2fa-b949f620adb1Roles"Roles@™(X≤(X∫(08X`h» (08X`hx®»»˙(08X`hx®»»ö(B4
+$8d85542c-f750-4741-99fc-d90b7b48e74eViews"Views≤B
+$6ca3e952-b76b-4b9c-a3b7-50a8940b7705BaseConfigsBaseConfigs@¬ê
+$06a3d7f5-3ca7-4222-a379-0ee7e1171253PluginsPlugins"«
+$3829EEAB-71BB-4BE2-91E6-70872B6FB85C0.1Blazor"Blazor code generation plugin(2g
+$1E35FCDB-6425-4C66-B047-6882738AF552
+Components%vPlugin UI components code generation 2
+Components:BlazorX"·
+$C94175E4-E8F4-4A84-871B-6994199A20760.1MsSql"7vSharpStudio plugin. Database design support for MS SQL(2i
+$0D85CF93-9134-45C6-B3B9-6BFAF4A12183Design MSSQL#DB structure creation and migration 2Design MSSQL:MsSqlX"˘
+$3A29FC48-3892-498A-AE36-CB0C9916C6C90.1
+PostgreSql";vSharpStudio plugin. Database design support for PostgreSql(2s
+$C641770F-CBA5-4FC5-8068-A21C00D6E492Design POSTGRESQL#DB structure creation and migration 2Design POSTGRESQL:
+PostgreSqlX"‘
+$052C7318-3D73-4605-B1AE-749FC7E104120.1DbRepository"4vSharpStudio plugin. DB access layer repository code(2Q
+$E59B393E-AF34-4438-977F-7BF120E28A0C
+RepositoryDb Access Layer 2
+Repository:DbRepositoryX"Â
+$16376EA9-1FBD-4945-8160-BCCC3262128B0.1Sqlite"7vSharpStudio plugin. Database design for Sqlite support(2k
+$553A6E65-FF70-4CEA-B7B4-53DD1DC55F0EDesign SQLITE#DB structure creation and migration 2Design SQLITE:SqliteX"µ
+$ED93228B-8D8E-456C-9688-37EEB1B2D8350.1Sample"+vSharpStudio plugin with several generators(2l
 $08744482-BE03-464B-81AB-DD482AB66103AbstractDbSchemaDescription Abstract Db Schema 2AbstractDbSchema2Y
 $7C2902AF-DF34-46FC-8911-A48EE7F9B2B0DbAccessDescription Db Access Layer 2DbAccess:SampleX"«
-$D535B939-6A33-4B96-B64C-F8FB78FD9F940.1Sample2"'vSharpStudio plugin with one generators(2[
-$8876C5ED-8375-403B-A792-D05019BD89E0	DbAccess2Description Db Access Layer 2	DbAccess2:Sample2X@	 D
-$d8982915-4f2c-4d4e-b787-927a09dd82c7ApplicationsApplications@
+$D535B939-6A33-4B96-B64C-F8FB78FD9F940.1Sample2"'vSharpStudio plugin with one generators(2[
+$8876C5ED-8375-403B-A792-D05019BD89E0	DbAccess2Description Db Access Layer 2	DbAccess2:Sample2X"Ë
+$EDE860F8-2E9B-4E17-8A80-2D52879D15AB0.1gRPC"&vSharpStudio plugin. gRPC service code(2Ç
+$32B15714-E660-4E29-9291-D647A1774149gRPC service<gRPC services server code, client code, protobuf defenitions 2gRPC service:gRPCX@	 D
+$35a6ae78-5552-449b-afd9-72d6f5c67176ApplicationsApplications@

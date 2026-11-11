@@ -1,12 +1,12 @@
 ﻿{
   "currentConfig": {
-    "guid": "1a953686-d343-40cc-b597-2ba6ab86874d",
+    "guid": "bdeeb4b4-776e-49de-8c90-dfd532f79e14",
     "name": "test2",
     "nameUi": "test2",
-    "lastUpdated": "2026-11-11T00:29:11.518276100Z",
+    "lastUpdated": "2026-11-11T00:42:56.668754200Z",
     "isNeedCurrentUpdate": true,
     "model": {
-      "guid": "cd099ec2-262f-4964-88c1-5f2d67dbdf55",
+      "guid": "37e0058a-22b0-4ff9-8c1e-7963418d569b",
       "name": "Model",
       "explicitSortingPosition": 2,
       "nameUi": "Model",
@@ -16,25 +16,25 @@
       "recordVersionFieldType": "VER_INT",
       "recordStateFieldName": "ReCoRdStAtE",
       "groupConstantGroups": {
-        "guid": "f8f49bce-a2aa-452b-aa57-45e9368c945a",
+        "guid": "576f7e88-9188-4db2-9eea-3bb1fd63fe11",
         "name": "Constants",
         "explicitSortingPosition": 8,
         "nameUi": "Constants",
         "prefixForCompositionNames": "Cnst"
       },
       "groupEnumerations": {
-        "guid": "81eee2e9-edaf-4dbb-ac45-0d6c8bef0f3a",
+        "guid": "8e4b1421-0fbe-48d2-a70b-10fe24524ad3",
         "name": "Enumerations",
         "nameUi": "Enumerations",
         "explicitSortingPosition": 7
       },
       "groupCatalogs": {
-        "guid": "6378d592-2fd3-451f-981c-6fb04ccfda96",
+        "guid": "cb4a38b6-84f5-46cc-b26d-f4a090cb7417",
         "name": "Catalogs",
         "explicitSortingPosition": 9,
         "nameUi": "Catalogs",
         "groupListCatalogs": {
-          "guid": "5985fd99-40a0-4c80-befb-91bd915cc125",
+          "guid": "e37df6fa-602b-4604-a7dc-44852993c25f",
           "name": "ListCatalogs",
           "nameUi": "ListCatalogs",
           "prefixForCompositionNames": "Ctlg",
@@ -49,19 +49,19 @@
           "propertyIsFolderName": "IsFolder"
         },
         "groupRelations": {
-          "guid": "a0c0020f-78d0-4fe9-a38c-ad00e4904175",
+          "guid": "ffe50aaa-e567-4500-9d42-cf3c3f9058e5",
           "name": "Relations",
           "explicitSortingPosition": 2,
           "nameUi": "Relations",
           "groupListManyToManyRelations": {
-            "guid": "4687c848-658d-4585-8d03-b96545384fdb",
+            "guid": "e0d1a031-83d5-4089-8392-bdade6116985",
             "name": "ManyToMany",
             "nameUi": "ManyToMany",
             "prefixForCompositionNames": "ManyToMany",
             "explicitSortingPosition": 3
           },
           "groupListOneToOneRelations": {
-            "guid": "d16da029-0709-4658-ad97-69c3273ff6be",
+            "guid": "b7cb57e2-5f57-4632-9b68-0efafbaf677d",
             "name": "OneToOne",
             "nameUi": "OneToOne",
             "prefixForCompositionNames": "OneToOne",
@@ -70,12 +70,12 @@
         }
       },
       "groupDocuments": {
-        "guid": "9dc3eab3-1336-46e7-94a5-7c7055a6296e",
+        "guid": "98734622-b72d-4cf7-9551-513e0e340eb7",
         "name": "Documents",
         "explicitSortingPosition": 11,
         "nameUi": "Documents",
         "groupListDocuments": {
-          "guid": "4eef7745-4ae3-4938-bc50-1e5e4444b6e3",
+          "guid": "06e5a0a9-99cf-4592-baf9-e4b90719a62f",
           "name": "ListDocuments",
           "nameUi": "ListDocuments",
           "prefixForCompositionNames": "Doc",
@@ -89,57 +89,57 @@
         "fiscalYearStartMonth": "MONTH_JANUARY",
         "fiscalYearStartMonthDay": 1,
         "groupRegisters": {
-          "guid": "d1e6f06a-ca98-4423-bfa8-be6c4bfcf254",
+          "guid": "5f676175-6d93-4a57-8c4c-94db762b9488",
           "name": "Registers",
           "nameUi": "Registers",
           "maxAmountRegisterDimensions": 5,
           "prefixForCompositionNames": "Reg",
           "explicitSortingPosition": 4,
-          "propertyRegGuidGuid": "c9fc0a1a-3980-41e3-a988-25b2bc65311d"
+          "propertyRegGuidGuid": "521c788f-a145-42c2-96c5-b05ab4f09e27"
         },
         "groupJournals": {
-          "guid": "9e77b520-4f60-4ab0-9df4-38034af62109",
+          "guid": "da1a1884-4e23-466d-9e7d-88fd8e6d8b16",
           "name": "Journals",
           "nameUi": "Journals",
           "explicitSortingPosition": 5
         },
         "groupListSequences": {
-          "guid": "69db0cb7-9920-4c02-9127-1d6a45a250c3",
+          "guid": "c56982ef-922f-4bab-ade2-66454746db0b",
           "name": "Sequences",
           "explicitSortingPosition": 2,
           "nameUi": "Sequences"
         },
         "documentTimeline": {
-          "guid": "7d81ea1c-09b0-48d3-9972-274dd84ef7a6",
+          "guid": "f11281fb-5e35-4a1e-847d-9595fd34a9ad",
           "name": "Timeline",
           "nameUi": "Timeline",
           "explicitSortingPosition": 1,
           "timeLineDocDateTimePropertyName": "DocDateTime",
           "groupProperties": {
-            "guid": "973a8461-582a-4879-9420-3474f714bc5f",
+            "guid": "5d33376c-fb7e-4e3d-8f71-064227f2529b",
             "name": "Properties",
             "nameUi": "Properties",
             "explicitSortingPosition": 1
           },
           "dicPositionsForStandartProperties": {
             "9": {
-              "guid": "12f63234-0936-4098-b40e-803481dd5bca",
+              "guid": "c5015eb6-9172-408c-a7fe-738713456480",
               "position": 11
             },
             "17": {
-              "guid": "3edbe65b-55f8-4a31-9845-ee1dc4543c9f",
+              "guid": "359c3d31-8424-430a-a621-b357d36b25b5",
               "position": 12
             },
             "19": {
-              "guid": "c0ee853f-3cfe-4f83-88ec-c4fa793fc57d",
+              "guid": "68a25021-ce96-469c-914d-519156eb270c",
               "position": 13
             },
             "18": {
-              "guid": "424e2b0b-9807-454b-846b-3d79ee5b9741",
+              "guid": "f435588d-7e16-4397-9cd1-f736d6b57b2e",
               "position": 14
             },
             "10": {
-              "guid": "04170475-ae93-48a7-b8af-cf829eb5d63f",
+              "guid": "78ff8f01-7ab9-4893-a70e-b397ba27a0a5",
               "position": 15
             }
           },
@@ -147,12 +147,12 @@
         }
       },
       "groupCommon": {
-        "guid": "aa466be4-6fde-4e96-a966-10fc736f76cb",
+        "guid": "bd5fa1be-7dd1-4534-91ff-9afe19886697",
         "name": "Common",
         "nameUi": "Common",
         "explicitSortingPosition": 6,
         "groupRoles": {
-          "guid": "ee3ae593-b7b5-4167-b0e8-38102cf051d3",
+          "guid": "b69566dd-ecc6-4297-a2fa-b949f620adb1",
           "name": "Roles",
           "nameUi": "Roles",
           "explicitSortingPosition": 2,
@@ -208,29 +208,119 @@
           }
         },
         "groupViewForms": {
-          "guid": "fd088055-7d40-457c-adf2-25df8d668a7b",
+          "guid": "8d85542c-f750-4741-99fc-d90b7b48e74e",
           "name": "Views",
           "nameUi": "Views"
         }
       }
     },
     "groupConfigLinks": {
-      "guid": "7a9a5c29-96c3-48c2-85a6-b116184f9cff",
+      "guid": "6ca3e952-b76b-4b9c-a3b7-50a8940b7705",
       "name": "BaseConfigs",
       "nameUi": "BaseConfigs",
       "explicitSortingPosition": 1
     },
     "groupPlugins": {
-      "guid": "7e5368bf-1fed-4476-9f77-4c30c281ff62",
+      "guid": "06a3d7f5-3ca7-4222-a379-0ee7e1171253",
       "name": "Plugins",
       "nameUi": "Plugins",
       "listPlugins": [
+        {
+          "guid": "3829EEAB-71BB-4BE2-91E6-70872B6FB85C",
+          "version": "0.1",
+          "name": "Blazor",
+          "description": "Blazor code generation plugin",
+          "explicitSortingPosition": 1,
+          "listGenerators": [
+            {
+              "guid": "1E35FCDB-6425-4C66-B047-6882738AF552",
+              "name": "Components",
+              "description": "vPlugin UI components code generation",
+              "explicitSortingPosition": 1,
+              "nameUi": "Components"
+            }
+          ],
+          "nameUi": "Blazor",
+          "isNew": true
+        },
+        {
+          "guid": "C94175E4-E8F4-4A84-871B-6994199A2076",
+          "version": "0.1",
+          "name": "MsSql",
+          "description": "vSharpStudio plugin. Database design support for MS SQL",
+          "explicitSortingPosition": 2,
+          "listGenerators": [
+            {
+              "guid": "0D85CF93-9134-45C6-B3B9-6BFAF4A12183",
+              "name": "Design MSSQL",
+              "description": "DB structure creation and migration",
+              "explicitSortingPosition": 1,
+              "nameUi": "Design MSSQL"
+            }
+          ],
+          "nameUi": "MsSql",
+          "isNew": true
+        },
+        {
+          "guid": "3A29FC48-3892-498A-AE36-CB0C9916C6C9",
+          "version": "0.1",
+          "name": "PostgreSql",
+          "description": "vSharpStudio plugin. Database design support for PostgreSql",
+          "explicitSortingPosition": 3,
+          "listGenerators": [
+            {
+              "guid": "C641770F-CBA5-4FC5-8068-A21C00D6E492",
+              "name": "Design POSTGRESQL",
+              "description": "DB structure creation and migration",
+              "explicitSortingPosition": 1,
+              "nameUi": "Design POSTGRESQL"
+            }
+          ],
+          "nameUi": "PostgreSql",
+          "isNew": true
+        },
+        {
+          "guid": "052C7318-3D73-4605-B1AE-749FC7E10412",
+          "version": "0.1",
+          "name": "DbRepository",
+          "description": "vSharpStudio plugin. DB access layer repository code",
+          "explicitSortingPosition": 4,
+          "listGenerators": [
+            {
+              "guid": "E59B393E-AF34-4438-977F-7BF120E28A0C",
+              "name": "Repository",
+              "description": "Db Access Layer",
+              "explicitSortingPosition": 1,
+              "nameUi": "Repository"
+            }
+          ],
+          "nameUi": "DbRepository",
+          "isNew": true
+        },
+        {
+          "guid": "16376EA9-1FBD-4945-8160-BCCC3262128B",
+          "version": "0.1",
+          "name": "Sqlite",
+          "description": "vSharpStudio plugin. Database design for Sqlite support",
+          "explicitSortingPosition": 5,
+          "listGenerators": [
+            {
+              "guid": "553A6E65-FF70-4CEA-B7B4-53DD1DC55F0E",
+              "name": "Design SQLITE",
+              "description": "DB structure creation and migration",
+              "explicitSortingPosition": 1,
+              "nameUi": "Design SQLITE"
+            }
+          ],
+          "nameUi": "Sqlite",
+          "isNew": true
+        },
         {
           "guid": "ED93228B-8D8E-456C-9688-37EEB1B2D835",
           "version": "0.1",
           "name": "Sample",
           "description": "vSharpStudio plugin with several generators",
-          "explicitSortingPosition": 1,
+          "explicitSortingPosition": 6,
           "listGenerators": [
             {
               "guid": "08744482-BE03-464B-81AB-DD482AB66103",
@@ -255,7 +345,7 @@
           "version": "0.1",
           "name": "Sample2",
           "description": "vSharpStudio plugin with one generators",
-          "explicitSortingPosition": 2,
+          "explicitSortingPosition": 7,
           "listGenerators": [
             {
               "guid": "8876C5ED-8375-403B-A792-D05019BD89E0",
@@ -267,12 +357,30 @@
           ],
           "nameUi": "Sample2",
           "isNew": true
+        },
+        {
+          "guid": "EDE860F8-2E9B-4E17-8A80-2D52879D15AB",
+          "version": "0.1",
+          "name": "gRPC",
+          "description": "vSharpStudio plugin. gRPC service code",
+          "explicitSortingPosition": 8,
+          "listGenerators": [
+            {
+              "guid": "32B15714-E660-4E29-9291-D647A1774149",
+              "name": "gRPC service",
+              "description": "gRPC services server code, client code, protobuf defenitions",
+              "explicitSortingPosition": 1,
+              "nameUi": "gRPC service"
+            }
+          ],
+          "nameUi": "gRPC",
+          "isNew": true
         }
       ],
       "explicitSortingPosition": 9
     },
     "groupAppSolutions": {
-      "guid": "d8982915-4f2c-4d4e-b787-927a09dd82c7",
+      "guid": "35a6ae78-5552-449b-afd9-72d6f5c67176",
       "name": "Applications",
       "nameUi": "Applications",
       "explicitSortingPosition": 10
