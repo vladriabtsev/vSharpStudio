@@ -6,7 +6,7 @@
     <InformationalVersion>0.0.0.0</InformationalVersion>
   </PropertyGroup>  
   <PropertyGroup>
-    <MyTargetFramework>net10.0</MyTargetFramework>
+    <MyTargetFramework>net11.0</MyTargetFramework>
     <!--<MyTargetFramework>net9.0</MyTargetFramework>-->
     <PlatformTarget>AnyCPU</PlatformTarget>
     <!--<Platforms>x64</Platforms>-->
@@ -26,6 +26,10 @@
   <PropertyGroup Condition="'$(MyTargetFramework)'=='net10.0'">
     <TargetFramework Condition="'$(TargetFrameworkVariation)'==''">net10.0</TargetFramework>
     <TargetFramework Condition="'$(TargetFrameworkVariation)'=='windows'">net10.0-windows</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(MyTargetFramework)'=='net11.0'">
+    <TargetFramework Condition="'$(TargetFrameworkVariation)'==''">net11.0</TargetFramework>
+    <TargetFramework Condition="'$(TargetFrameworkVariation)'=='windows'">net11.0-windows</TargetFramework>
   </PropertyGroup>
   <!--for project files-->
   <!--https://learn.microsoft.com/en-us/nuget/concepts/package-versioning?tabs=semver20sort-->
