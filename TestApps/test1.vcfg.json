@@ -1,12 +1,12 @@
 ﻿{
   "currentConfig": {
-    "guid": "1eeb7c4a-8b03-4b12-a1e9-3d6996f78842",
+    "guid": "6b3e0eac-71c7-4c95-8400-1b715d1481f6",
     "name": "Config",
     "nameUi": "Config",
-    "lastUpdated": "2026-11-25T23:04:16.565646200Z",
+    "lastUpdated": "2026-11-27T15:53:05.010566900Z",
     "isNeedCurrentUpdate": true,
     "model": {
-      "guid": "9492f404-09be-471c-ba6a-ca86b2efc9e9",
+      "guid": "3fb263ac-5119-4723-80de-627d7bfc3d9b",
       "name": "Model",
       "explicitSortingPosition": 2,
       "nameUi": "Model",
@@ -16,15 +16,15 @@
       "recordVersionFieldType": "VER_INT",
       "recordStateFieldName": "ReCoRdStAtE",
       "groupConstantGroups": {
-        "guid": "8de04e6f-584e-4ebe-97eb-fc9bf162753c",
+        "guid": "a336282f-8ffa-41a8-b8cb-b3a45806319a",
         "name": "Constants",
         "explicitSortingPosition": 8,
         "nameUi": "Constants",
         "prefixForCompositionNames": "Cnst",
         "listNodeGeneratorsSettings": [
           {
-            "guid": "4e7c5971-b0ff-4a08-8668-f2c0aa78f200",
-            "appProjectGeneratorGuid": "c79d6f29-8e32-4e1f-ae6a-d378c12a2fb5",
+            "guid": "d75a2655-28a2-427c-ba57-e537badc08d2",
+            "appProjectGeneratorGuid": "d5962dcc-b97b-4ef9-b63c-f71ef48c2b49",
             "name": "Sample-DbAccess",
             "nameUi": "Sample-DbAccess",
             "explicitSortingPosition": 1
@@ -32,14 +32,14 @@
         ]
       },
       "groupEnumerations": {
-        "guid": "311eef19-8c24-495f-8f26-60b6921b6dab",
+        "guid": "9ff81d0e-9bba-4e6a-afe1-90eaab8a1228",
         "name": "Enumerations",
         "nameUi": "Enumerations",
         "explicitSortingPosition": 7,
         "listNodeGeneratorsSettings": [
           {
-            "guid": "35ed3adf-881a-4ae8-b72a-91d3db0d3759",
-            "appProjectGeneratorGuid": "c79d6f29-8e32-4e1f-ae6a-d378c12a2fb5",
+            "guid": "805c2d48-e1f6-463a-9912-41133b9a9ff0",
+            "appProjectGeneratorGuid": "d5962dcc-b97b-4ef9-b63c-f71ef48c2b49",
             "name": "Sample-DbAccess",
             "nameUi": "Sample-DbAccess",
             "explicitSortingPosition": 1
@@ -47,12 +47,12 @@
         ]
       },
       "groupCatalogs": {
-        "guid": "1cfc9c82-2419-4c5a-ace3-54b35dbf2cef",
+        "guid": "74764848-bdc4-411b-ace2-72ae0a6261b6",
         "name": "Catalogs",
         "explicitSortingPosition": 9,
         "nameUi": "Catalogs",
         "groupListCatalogs": {
-          "guid": "c472ecf6-975b-47ae-a951-bb9ace58b706",
+          "guid": "5121f843-ff4c-481a-82b2-d351f977779f",
           "name": "ListCatalogs",
           "nameUi": "ListCatalogs",
           "prefixForCompositionNames": "Ctlg",
@@ -67,19 +67,19 @@
           "propertyIsFolderName": "IsFolder"
         },
         "groupRelations": {
-          "guid": "55c14024-190b-4ecb-9f28-46fb9b20c30b",
+          "guid": "29bb999a-0246-49e1-8888-57bccfe15944",
           "name": "Relations",
           "explicitSortingPosition": 2,
           "nameUi": "Relations",
           "groupListManyToManyRelations": {
-            "guid": "d048655c-2ad4-405a-b3d4-c6fe3894f490",
+            "guid": "2c9b1914-5d96-482f-a83d-69dae2096217",
             "name": "ManyToMany",
             "nameUi": "ManyToMany",
             "prefixForCompositionNames": "ManyToMany",
             "explicitSortingPosition": 3
           },
           "groupListOneToOneRelations": {
-            "guid": "cac120db-5893-41e1-a3a5-d6df55007fb7",
+            "guid": "29ac51f2-b779-4795-ba7a-f0c2f2330c33",
             "name": "OneToOne",
             "nameUi": "OneToOne",
             "prefixForCompositionNames": "OneToOne",
@@ -88,12 +88,12 @@
         }
       },
       "groupDocuments": {
-        "guid": "a3f33efd-c5a2-4af4-bed2-d9df7dfc8fb5",
+        "guid": "9d0fedc6-d6a2-4943-aa4a-594cb9f9d7ff",
         "name": "Documents",
         "explicitSortingPosition": 11,
         "nameUi": "Documents",
         "groupListDocuments": {
-          "guid": "ff170dfc-433f-4961-95d7-37a47644a0c3",
+          "guid": "274f26dc-be4f-4dad-b5a3-2c7994a9306c",
           "name": "ListDocuments",
           "nameUi": "ListDocuments",
           "prefixForCompositionNames": "Doc",
@@ -107,57 +107,57 @@
         "fiscalYearStartMonth": "MONTH_JANUARY",
         "fiscalYearStartMonthDay": 1,
         "groupRegisters": {
-          "guid": "ea18b961-ecc4-4c73-9afa-593af2f63b1a",
+          "guid": "dd0300a2-0b0e-49b6-8e13-5ccf197d01d6",
           "name": "Registers",
           "nameUi": "Registers",
           "maxAmountRegisterDimensions": 5,
           "prefixForCompositionNames": "Reg",
           "explicitSortingPosition": 4,
-          "propertyRegGuidGuid": "cf3bb540-213e-4c89-adc1-aed95a8999ae"
+          "propertyRegGuidGuid": "b0e98b7f-758a-4ab9-b1ff-413d59cd86f4"
         },
         "groupJournals": {
-          "guid": "9731f79d-f1cb-43b8-a8d6-382d49687536",
+          "guid": "6c5356e6-acac-46ad-9d07-c0d326bf707a",
           "name": "Journals",
           "nameUi": "Journals",
           "explicitSortingPosition": 5
         },
         "groupListSequences": {
-          "guid": "4e689926-2e76-4f4f-889e-ef1612b58a20",
+          "guid": "3e149c5a-6055-4172-9d3e-761698632139",
           "name": "Sequences",
           "explicitSortingPosition": 2,
           "nameUi": "Sequences"
         },
         "documentTimeline": {
-          "guid": "7142171e-78fc-4c91-8a55-4dc801432376",
+          "guid": "b8c48ed4-58b8-40fe-a3c6-210464a348d9",
           "name": "Timeline",
           "nameUi": "Timeline",
           "explicitSortingPosition": 1,
           "timeLineDocDateTimePropertyName": "DocDateTime",
           "groupProperties": {
-            "guid": "0bce89fc-dc27-4731-83dc-2eaa14e172bb",
+            "guid": "f3a74e69-f9a0-4a6e-bc86-45d814acd67e",
             "name": "Properties",
             "nameUi": "Properties",
             "explicitSortingPosition": 1
           },
           "dicPositionsForStandartProperties": {
             "9": {
-              "guid": "e9617798-6039-4c32-b2c5-2c8b35c0f732",
+              "guid": "3bdaa18b-9705-497b-a388-54542d86a336",
               "position": 11
             },
             "17": {
-              "guid": "58ad9a92-1d68-4b3b-a766-734e52f36838",
+              "guid": "57f6a402-709f-40fa-b4dd-ad6ea57c39e9",
               "position": 12
             },
             "19": {
-              "guid": "133d80eb-8954-467b-9eac-d8b2b86e18e0",
+              "guid": "a521e084-2b07-4bcc-b407-72a11d95139f",
               "position": 13
             },
             "18": {
-              "guid": "d91b80e4-66b3-469b-a36c-ddff52641057",
+              "guid": "a2bc5c10-34d5-4ea7-a7b4-54a0e837c847",
               "position": 14
             },
             "10": {
-              "guid": "43486645-b3ac-4590-8f97-f98fbd86c02b",
+              "guid": "64689b35-4b5a-4c76-a8b9-ebfdd5c68ced",
               "position": 15
             }
           },
@@ -165,12 +165,12 @@
         }
       },
       "groupCommon": {
-        "guid": "1ddb3b2c-b038-466d-ba7a-3aa642546a07",
+        "guid": "64acd207-9813-4925-a88b-9bc4613849c2",
         "name": "Common",
         "nameUi": "Common",
         "explicitSortingPosition": 6,
         "groupRoles": {
-          "guid": "3f795e97-d757-4e3f-b9d3-36cbd27f20e5",
+          "guid": "f0025f13-7bbd-4a99-92a2-f1f4c559205b",
           "name": "Roles",
           "nameUi": "Roles",
           "explicitSortingPosition": 2,
@@ -226,15 +226,15 @@
           }
         },
         "groupViewForms": {
-          "guid": "948f1376-3ca9-45cb-aade-7b12ce41bef8",
+          "guid": "aa30dc1a-7860-4aa9-aa7c-c57d8cd89557",
           "name": "Views",
           "nameUi": "Views"
         }
       },
       "listNodeGeneratorsSettings": [
         {
-          "guid": "edd3cfb4-4ea6-4085-8d78-9eea9c91bfce",
-          "appProjectGeneratorGuid": "c79d6f29-8e32-4e1f-ae6a-d378c12a2fb5",
+          "guid": "971dead2-8805-4cb8-9f11-f096ec45ecbd",
+          "appProjectGeneratorGuid": "d5962dcc-b97b-4ef9-b63c-f71ef48c2b49",
           "name": "Sample-DbAccess",
           "nameUi": "Sample-DbAccess",
           "explicitSortingPosition": 1,
@@ -248,13 +248,13 @@
       ]
     },
     "groupConfigLinks": {
-      "guid": "b74fbef9-3f12-4544-b0c6-0109f055e019",
+      "guid": "1968af1a-66ae-4ef4-90dd-e26021a72270",
       "name": "BaseConfigs",
       "nameUi": "BaseConfigs",
       "explicitSortingPosition": 1
     },
     "groupPlugins": {
-      "guid": "92a0c73a-2e7f-4495-b834-cdb523a86316",
+      "guid": "6be78762-5446-4d19-9e18-e8e5106a7205",
       "name": "Plugins",
       "nameUi": "Plugins",
       "listPlugins": [
@@ -395,13 +395,13 @@
       "explicitSortingPosition": 9
     },
     "groupAppSolutions": {
-      "guid": "ad502b18-1ba2-46b1-aeac-40b49b0d04ac",
+      "guid": "89d11d16-0246-4502-8eb8-5e5b31e80d8f",
       "name": "Applications",
       "nameUi": "Applications",
       "explicitSortingPosition": 10,
       "listAppSolutions": [
         {
-          "guid": "2a0eb137-dde8-4580-ba8a-7fadc3af7712",
+          "guid": "5766ca1b-01c6-484e-b094-c938d05cf2ef",
           "name": "Solution",
           "nameUi": "Solution",
           "explicitSortingPosition": 1,
@@ -409,7 +409,7 @@
           "isNew": true,
           "listAppProjects": [
             {
-              "guid": "809a5105-8a02-4ae7-92e2-b331ae5dcc8d",
+              "guid": "7d44f661-a540-4f3f-9b10-a03de443feda",
               "name": "Project1",
               "nameUi": "Project1",
               "explicitSortingPosition": 1,
@@ -417,7 +417,7 @@
               "isNew": true,
               "listAppProjectGenerators": [
                 {
-                  "guid": "c79d6f29-8e32-4e1f-ae6a-d378c12a2fb5",
+                  "guid": "d5962dcc-b97b-4ef9-b63c-f71ef48c2b49",
                   "name": "Sample-DbAccess",
                   "nameUi": "Sample-DbAccess",
                   "explicitSortingPosition": 1,
@@ -450,12 +450,12 @@
     }
   },
   "prevStableConfig": {
-    "guid": "29630082-fea4-4a8b-9bdb-0d6e2e165896",
+    "guid": "82e272b7-420d-4037-9bea-b440d51f586f",
     "name": "Config",
     "nameUi": "Config",
-    "lastUpdated": "2026-11-25T23:04:16.423860200Z",
+    "lastUpdated": "2026-11-27T15:53:04.862929100Z",
     "model": {
-      "guid": "2dbf18ba-9f53-42e1-a407-739975c07893",
+      "guid": "ff84c3ac-b8a2-4935-a672-1f5b43968b5c",
       "name": "Model",
       "explicitSortingPosition": 2,
       "nameUi": "Model",
@@ -465,19 +465,19 @@
       "recordVersionFieldType": "VER_INT",
       "recordStateFieldName": "ReCoRdStAtE",
       "groupConstantGroups": {
-        "guid": "15dbc025-2d16-4458-a0e7-bedd8d711527",
+        "guid": "29d31b11-2d1c-4339-8fe6-887b3dd3abcc",
         "name": "Constants",
         "explicitSortingPosition": 8,
         "nameUi": "Constants",
         "prefixForCompositionNames": "Cnst"
       },
       "groupEnumerations": {
-        "guid": "46ea75a3-a04b-4680-bc46-bf21ff5d72c5",
+        "guid": "29d6044d-5ad5-4d78-bac4-be9cec4a6058",
         "name": "Enumerations",
         "nameUi": "Enumerations",
         "listEnumerations": [
           {
-            "guid": "1dab02ef-9d4f-4375-a9ef-535c84ef1685",
+            "guid": "6da8e89d-5893-4634-a171-6eb991ce358a",
             "name": "c1",
             "explicitSortingPosition": 1,
             "nameUi": "c1",
@@ -485,7 +485,7 @@
             "dataTypeLength": 10,
             "listEnumerationPairs": [
               {
-                "guid": "738575ae-d5cd-49c3-bce4-44ace7223c0d",
+                "guid": "f09a750f-c03f-467e-9482-34c9d860d61c",
                 "name": "e1",
                 "explicitSortingPosition": 1,
                 "nameUi": "e1",
@@ -494,7 +494,7 @@
                 "isNew": true
               },
               {
-                "guid": "2968aba1-8c4e-4769-abad-3789c39596ab",
+                "guid": "70d45db7-dead-4a5f-9b56-1e3d36613a1e",
                 "name": "e2",
                 "explicitSortingPosition": 2,
                 "nameUi": "e2",
@@ -502,7 +502,7 @@
                 "isNew": true
               },
               {
-                "guid": "ddbe23f5-eaa0-4ff9-ab38-d21060482934",
+                "guid": "49e4bc4f-5688-4ec3-bf3f-a025b3239c56",
                 "name": "e3",
                 "explicitSortingPosition": 3,
                 "nameUi": "e3",
@@ -516,12 +516,12 @@
         "explicitSortingPosition": 7
       },
       "groupCatalogs": {
-        "guid": "7ed9001c-8642-4450-b5de-6ec8e4a17b9f",
+        "guid": "5ff7c28b-9321-4460-8fbc-8faf092679a6",
         "name": "Catalogs",
         "explicitSortingPosition": 9,
         "nameUi": "Catalogs",
         "groupListCatalogs": {
-          "guid": "10079396-6ca0-4931-9c0e-49a8517597d6",
+          "guid": "363282a2-3296-4e29-ac8f-051b1d038ca2",
           "name": "ListCatalogs",
           "nameUi": "ListCatalogs",
           "prefixForCompositionNames": "Ctlg",
@@ -536,19 +536,19 @@
           "propertyIsFolderName": "IsFolder"
         },
         "groupRelations": {
-          "guid": "4e24135f-081c-434d-8d5b-3df1aa42f1dd",
+          "guid": "93648fa6-09da-49c4-a310-4436849fbcc5",
           "name": "Relations",
           "explicitSortingPosition": 2,
           "nameUi": "Relations",
           "groupListManyToManyRelations": {
-            "guid": "76fa8d84-e0ef-48e4-a41f-8dbd7cf52462",
+            "guid": "88f885a1-66de-4deb-8468-42daf89dbde1",
             "name": "ManyToMany",
             "nameUi": "ManyToMany",
             "prefixForCompositionNames": "ManyToMany",
             "explicitSortingPosition": 3
           },
           "groupListOneToOneRelations": {
-            "guid": "fad66508-022b-4c8e-be0e-e72962f9aff9",
+            "guid": "7bd01485-6a7f-4e0b-a1ed-7df3adc3f153",
             "name": "OneToOne",
             "nameUi": "OneToOne",
             "prefixForCompositionNames": "OneToOne",
@@ -557,12 +557,12 @@
         }
       },
       "groupDocuments": {
-        "guid": "00f21a38-23a5-4967-87db-fe7fd5116f03",
+        "guid": "564ee7cb-668b-428b-adb7-ee293bd3ca5a",
         "name": "Documents",
         "explicitSortingPosition": 11,
         "nameUi": "Documents",
         "groupListDocuments": {
-          "guid": "b2d4a3e1-a6a3-4130-9c13-664ae96e17c4",
+          "guid": "de79c6e2-7fe8-4149-b931-c03eff70b49f",
           "name": "ListDocuments",
           "nameUi": "ListDocuments",
           "prefixForCompositionNames": "Doc",
@@ -576,57 +576,57 @@
         "fiscalYearStartMonth": "MONTH_JANUARY",
         "fiscalYearStartMonthDay": 1,
         "groupRegisters": {
-          "guid": "782a5a05-3b66-469d-8cd5-440c4d5fe9eb",
+          "guid": "091f3742-c0e0-403a-9875-416ab985c371",
           "name": "Registers",
           "nameUi": "Registers",
           "maxAmountRegisterDimensions": 5,
           "prefixForCompositionNames": "Reg",
           "explicitSortingPosition": 4,
-          "propertyRegGuidGuid": "6d1d664d-1b8d-4c73-97ee-dce2b9480dfe"
+          "propertyRegGuidGuid": "916fc2bb-6fd9-415b-8cea-5510dec657b5"
         },
         "groupJournals": {
-          "guid": "652dedd8-31e1-4820-9c0d-8203eeb9f571",
+          "guid": "726c7117-3950-465c-9f39-0f67b34621e3",
           "name": "Journals",
           "nameUi": "Journals",
           "explicitSortingPosition": 5
         },
         "groupListSequences": {
-          "guid": "b223a84a-abe4-4270-9b88-f166b56a3a8d",
+          "guid": "e4244f16-f7ef-471f-a352-887019b170b2",
           "name": "Sequences",
           "explicitSortingPosition": 2,
           "nameUi": "Sequences"
         },
         "documentTimeline": {
-          "guid": "b4d2a532-fff4-4037-ac1a-61412efa7a78",
+          "guid": "668edb89-1dbe-47b6-bc2b-1c39b4e48491",
           "name": "Timeline",
           "nameUi": "Timeline",
           "explicitSortingPosition": 1,
           "timeLineDocDateTimePropertyName": "DocDateTime",
           "groupProperties": {
-            "guid": "78f720b4-2fca-435c-91a1-b1581f66ea26",
+            "guid": "5f5d2bc6-dde5-495e-b64e-0ac5aaa27188",
             "name": "Properties",
             "nameUi": "Properties",
             "explicitSortingPosition": 1
           },
           "dicPositionsForStandartProperties": {
             "9": {
-              "guid": "2cc6d0fe-8b6b-4103-a41d-20bdf08b4f65",
+              "guid": "42a04aa1-da56-4705-99a9-c736e57b8055",
               "position": 11
             },
             "17": {
-              "guid": "ea3cf724-a706-4695-af07-6a5fbb679e3b",
+              "guid": "f8372af5-9d6b-40bf-9b5b-4732013ad60b",
               "position": 12
             },
             "19": {
-              "guid": "7af0d01f-83eb-4922-8c36-92ce250237bf",
+              "guid": "4c936cee-403d-4bde-99e0-23a90d7db5b8",
               "position": 13
             },
             "18": {
-              "guid": "97dc047f-9e26-4419-8d51-35405d3281f0",
+              "guid": "b0fc1eae-d806-4d7f-ba23-9bfae0774f16",
               "position": 14
             },
             "10": {
-              "guid": "5ac02a80-e220-498d-8062-c9fe35b6aba4",
+              "guid": "3367b274-233c-47ab-a29e-b231d96cc0b2",
               "position": 15
             }
           },
@@ -634,12 +634,12 @@
         }
       },
       "groupCommon": {
-        "guid": "f00fbac9-e155-40cb-ac51-0452bc0d9d21",
+        "guid": "35fe5cd9-86e9-4f23-aeed-9501bbb6fc1e",
         "name": "Common",
         "nameUi": "Common",
         "explicitSortingPosition": 6,
         "groupRoles": {
-          "guid": "112edfd5-1ff6-490d-a0c1-3121f5d4fd3a",
+          "guid": "6cd664dc-ce93-4033-8065-6e6678d809ab",
           "name": "Roles",
           "nameUi": "Roles",
           "explicitSortingPosition": 2,
@@ -695,20 +695,20 @@
           }
         },
         "groupViewForms": {
-          "guid": "f4bdb8fc-7afb-494d-992b-0ead14611c16",
+          "guid": "a05d6756-c911-4c89-98d3-50bae07380ab",
           "name": "Views",
           "nameUi": "Views"
         }
       }
     },
     "groupConfigLinks": {
-      "guid": "e94357e2-9f00-4acc-98cf-345bd57188e0",
+      "guid": "0bc583ba-dbfc-49a4-a726-d678819a69a5",
       "name": "BaseConfigs",
       "nameUi": "BaseConfigs",
       "explicitSortingPosition": 1
     },
     "groupPlugins": {
-      "guid": "23ad52fc-68b7-479a-9b9b-d015ffa83696",
+      "guid": "ddd604ae-8653-4c23-b9dd-0631764e19cb",
       "name": "Plugins",
       "nameUi": "Plugins",
       "listPlugins": [
@@ -849,7 +849,7 @@
       "explicitSortingPosition": 9
     },
     "groupAppSolutions": {
-      "guid": "fdd10c00-3ca0-499e-a01e-3d6ddab75aa1",
+      "guid": "3b2c4b9c-12bd-4c4f-83bc-33d674f84fe1",
       "name": "Applications",
       "nameUi": "Applications",
       "explicitSortingPosition": 10
