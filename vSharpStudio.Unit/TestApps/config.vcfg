@@ -1,59 +1,63 @@
-ú
-$b0ed4980-933c-401c-985b-f38f44b697d1test1*test1:‡Œ¶ÿ‰Úì8Ä™∞
-$ea767f20-6177-4956-b07f-cc101c8c50c2Model *Model@rIdíReCoRdVeRsIoNò¢ReCoRdStAtE™¶
-$726d0641-42da-4c22-81e5-210fbb8e1c2a	Constants"	Constants2CnstB›
-$e3a38e99-54cb-4917-9f27-731b50c6f2a3Gr"Gr2D
-$ef1dfc0c-5ff5-4f06-8271-3a704f3b0399c1"c12
+ô 
+$90f4f819-db4a-4b24-9458-ba3c6e83d144test1*test1:¸ñ˝ÿ‡ÖÅÜÄ™∞
+$8a5ff388-ab54-4b9d-ba7d-8ef9a031b4fbModel *Model@rIdíReCoRdVeRsIoNò¢ReCoRdStAtE™¶
+$06940144-2544-4136-acb8-b3f1492abe49	Constants"	Constants2CnstB›
+$4d8bb597-094d-4f0d-890e-e5a0a65372b9Gr"Gr2D
+$cc980b2e-ac70-4688-8811-72a731f88b72c1"c12
 PhpÅÄÄ HXh≤,	(
-$a103a406-3001-44a5-aa03-043e223b029c≤,
+$77e20a15-6d78-4a76-86f5-92153c805145≤,
 (
-$1217b040-fa91-4da9-9b1f-b4472b7d4727∏X≤D
-$48f10fb0-977b-4144-89ca-098dc10f5811Enumerations"Enumerations@∫í
-$eebaea59-dd77-4756-95f8-58743df30913Catalogs	"CatalogsB}
-$56a5d1a3-e78c-4d55-856e-c43d4e779304ListCatalogs"ListCatalogs2CtlgH∞∫Code¿ Name⁄DescriptionÄê¬IsFolderJ‘
-$ad6fe8fd-b138-47f6-a2c4-c5833d4caeaf	Relations"	Relations:L
-$9da6f86d-4536-48cf-aa2c-132cfa184c5e
+$deb46ace-f656-4f7f-a45d-ef79849c2dc4∏X≤D
+$df98a348-8bfd-4282-b6ba-dca3485c1502Enumerations"Enumerations@∫í
+$54545c95-c0d9-4c85-93f8-2aeb93a77f1bCatalogs	"CatalogsB}
+$2fcceb91-00cf-4941-b446-40e3fb65cde9ListCatalogs"ListCatalogs2CtlgH∞∫Code¿ Name⁄DescriptionÄê¬IsFolderJ‘
+$ca08334e-a355-4f07-8165-c7a02a85a1ad	Relations"	Relations:L
+$3d2c97aa-e8d0-4dbf-a420-e52b2888636c
 ManyToMany"
 ManyToMany2
 ManyToManyHBF
-$8d6be350-5534-410f-bba3-2aee3992cccdOneToOne"OneToOne2OneToOneH¬∏
-$578e9dac-f710-47c4-8d14-51ce26647669	Documents"	DocumentsBÉ
-$fde63601-8fba-4c50-b9a7-748205297cb1ListDocuments"ListDocuments2Doc@rDocShortTypeId∫Ä»é¸çˇˇˇˇ 	DocNumber–⁄IsPostedÄà¢m
-$1f3b5bbe-5af6-4e12-9249-67b41137f840	Registers"	Registers0JRegÄ⁄$77a0977a-e206-46b1-a4c3-27f98f897e89™<
-$5387e163-d3ee-4fa5-8521-57823d33a5d0Journals"Journals@≤>
-$47cebc27-9f06-4487-bca4-1dc475e36fc2	Sequences"	Sequences∫˙
-$1927da1c-f248-444c-ab97-00c3e983fa29Timeline"Timeline@bDocDateTimeí@
-$0f7a4d82-900c-4ca7-8083-7fd31653e004
+$9df82547-7334-43ea-a6ab-67f5e9faea8dOneToOne"OneToOne2OneToOneH¬∏
+$43d8688b-9d82-4a47-ab00-3729c262d585	Documents"	DocumentsBÉ
+$b33c5858-fc8d-4633-95bf-7dedcc5f5b9bListDocuments"ListDocuments2Doc@rDocShortTypeId∫Ä»é¸çˇˇˇˇ 	DocNumber–⁄IsPostedÄà¢m
+$97a397ff-e118-4278-9ce3-6ddedfbf4e5c	Registers"	Registers0JRegÄ⁄$f434de49-582c-4db9-bb81-4a3e7e1aea0c™<
+$d7b0b1d3-f0e2-4250-9bb4-b0f2e3705251Journals"Journals@≤>
+$eaee9f43-83cc-4803-b790-b49759c1eb7b	Sequences"	Sequences∫˙
+$c63749ab-c0b7-482b-81d2-d48e3bd6d525Timeline"Timeline@bDocDateTimeí@
+$108e8edf-de04-4d13-8c4a-2469d7f9b268
 Properties"
 Properties@≤,	(
-$68b655c7-11a8-430f-a54e-4c9ff9608ca6≤,(
-$48d8f159-7033-4f28-89fa-e887fe6a8c69≤,(
-$db6823d3-f9b1-462b-b749-2633c7b4ef92≤,(
-$a4d1f5e2-2773-4b39-9766-18b0cca78ec4≤,
+$f0ee6451-a3a6-43ea-9ffe-78cf63665469≤,(
+$10e07a62-744a-4c22-b4ec-2ada4b2a515d≤,(
+$448d4afe-09f9-4a4c-85bb-9fa276d6342c≤,(
+$6b4cf3f2-f3f3-415a-83da-4e2956d796c7≤,
 (
-$e1b16787-b994-40b2-907a-ad95dd874d79∏“å
-$233ece36-8199-4d07-9e5f-41b69fb9d5f8Common"Common0:õ
-$eca60cb5-e58d-4219-8e82-abea82d86a6cRoles"Roles@™(X≤(X∫(08X`h» (08X`hx®»»˙(08X`hx®»»ö(B4
-$9989b784-7140-446e-bb51-822d436c372aViews"Views≤B
-$2a006bd4-61fb-44ee-b4d1-afca604cea35BaseConfigsBaseConfigs@¬î
-$55e1cf10-f67f-4a8b-82ca-435727edd423PluginsPlugins"«
+$c14babfc-24fc-437e-a03e-635b8b6b53ac∏“å
+$61a07b9b-52e2-47b0-8849-803a6323f8deCommon"Common0:õ
+$8bff3703-5d41-47c2-a089-2568befaa470Roles"Roles@™(X≤(X∫(08X`h» (08X`hx®»»˙(08X`hx®»»ö(B4
+$0d631738-e850-429d-96f1-c50fc0df7f62Views"Views≤B
+$77987eaf-b055-4409-9cec-a7bb2e68d9aaBaseConfigsBaseConfigs@¬ê
+$7495bf50-8776-4012-90d2-a6ea8dbabd69PluginsPlugins"«
 $3829EEAB-71BB-4BE2-91E6-70872B6FB85C0.1Blazor"Blazor code generation plugin(2g
 $1E35FCDB-6425-4C66-B047-6882738AF552
 Components%vPlugin UI components code generation 2
 Components:BlazorX"·
 $C94175E4-E8F4-4A84-871B-6994199A20760.1MsSql"7vSharpStudio plugin. Database design support for MS SQL(2i
-$0D85CF93-9134-45C6-B3B9-6BFAF4A12183Design MSSQL#DB structure creation and migration 2Design MSSQL:MsSqlX"‘
-$052C7318-3D73-4605-B1AE-749FC7E104120.1DbRepository"4vSharpStudio plugin. DB access layer repository code(2Q
+$0D85CF93-9134-45C6-B3B9-6BFAF4A12183Design MSSQL#DB structure creation and migration 2Design MSSQL:MsSqlX"˘
+$3A29FC48-3892-498A-AE36-CB0C9916C6C90.1
+PostgreSql";vSharpStudio plugin. Database design support for PostgreSql(2s
+$C641770F-CBA5-4FC5-8068-A21C00D6E492Design POSTGRESQL#DB structure creation and migration 2Design POSTGRESQL:
+PostgreSqlX"‘
+$052C7318-3D73-4605-B1AE-749FC7E104120.1DbRepository"4vSharpStudio plugin. DB access layer repository code(2Q
 $E59B393E-AF34-4438-977F-7BF120E28A0C
 RepositoryDb Access Layer 2
 Repository:DbRepositoryX"Â
-$16376EA9-1FBD-4945-8160-BCCC3262128B0.1Sqlite"7vSharpStudio plugin. Database design for Sqlite support(2k
+$16376EA9-1FBD-4945-8160-BCCC3262128B0.1Sqlite"7vSharpStudio plugin. Database design for Sqlite support(2k
 $553A6E65-FF70-4CEA-B7B4-53DD1DC55F0EDesign SQLITE#DB structure creation and migration 2Design SQLITE:SqliteX"µ
-$ED93228B-8D8E-456C-9688-37EEB1B2D8350.1Sample"+vSharpStudio plugin with several generators(2l
+$ED93228B-8D8E-456C-9688-37EEB1B2D8350.1Sample"+vSharpStudio plugin with several generators(2l
 $08744482-BE03-464B-81AB-DD482AB66103AbstractDbSchemaDescription Abstract Db Schema 2AbstractDbSchema2Y
 $7C2902AF-DF34-46FC-8911-A48EE7F9B2B0DbAccessDescription Db Access Layer 2DbAccess:SampleX"«
-$D535B939-6A33-4B96-B64C-F8FB78FD9F940.1Sample2"'vSharpStudio plugin with one generators(2[
+$D535B939-6A33-4B96-B64C-F8FB78FD9F940.1Sample2"'vSharpStudio plugin with one generators(2[
 $8876C5ED-8375-403B-A792-D05019BD89E0	DbAccess2Description Db Access Layer 2	DbAccess2:Sample2X"Ë
-$EDE860F8-2E9B-4E17-8A80-2D52879D15AB0.1gRPC"&vSharpStudio plugin. gRPC service code(2Ç
+$EDE860F8-2E9B-4E17-8A80-2D52879D15AB0.1gRPC"&vSharpStudio plugin. gRPC service code(2Ç
 $32B15714-E660-4E29-9291-D647A1774149gRPC service<gRPC services server code, client code, protobuf defenitions 2gRPC service:gRPCX@	 D
-$7a476ea1-2343-47b4-aaf5-0566343dcc79ApplicationsApplications@
+$52f26193-fad6-41b2-a880-2e66365acf52ApplicationsApplications@
